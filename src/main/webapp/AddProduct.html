@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style>
+
+body{
+	background-image: url(ecommerce-mcommerce-featured-image-5fd09a3a5ff2a-1-1.png);
+	background-position: center;
+	
+	background-repeat: no-repeat;
+	margin: 0;
+	padding: 0; 
+}	
+header{
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background-color: orange;
+	margin-bottom: 30px;
+	box-shadow: 0px 0px 10px yellow;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	font-weight: bolder;
+	letter-spacing: 2px;
+	font-size: larger;
+}
+fieldset{
+	width: fit-content;
+	margin: 0 auto;
+	box-shadow: 0px 0px 20px yellow;
+	border-radius: 5px;
+	margin-top: 25px;
+	background-color: beige;
+	opacity: 95%;
+	text-align: left;
+	align-items: center;
+	padding: 30px;
+	border: 0px;
+}
+label{
+	text-align: center;
+	display: block;
+	padding: 10px;
+	line-height: 2px;
+	text-transform: uppercase;
+	font-family: 'Courier New', Courier, monospace;
+	font-weight: bolder;
+	letter-spacing: 1px;
+	font-size: large;
+	
+}	
+input{
+	margin: 0px 180px;
+	width: 250px;
+	box-shadow: 0px 0px 10px rgb(255, 128, 64);
+	border-radius: 4px;
+	border: 0;
+	padding: 5px;
+	background-color: rgb(246, 246, 246);
+}
+button{
+	display: block;
+	margin: 0px  auto;
+	cursor: pointer;
+	background-color: limegreen;
+	border-radius: 4px;
+	text-transform: uppercase;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	font-weight: bolder;
+	letter-spacing: 1px;
+	padding: 5px;
+	box-shadow: 0px 0px 5px rgb(0, 0, 0);
+	border: 0;
+}
+button:active{
+	background-color: darkorange;
+}
+hr{
+	border: 1px darkred solid;
+}	
+legend{
+	width: fit-content;
+	margin:auto;
+	font-family: 'Courier New', Courier, monospace;
+	font-weight: bolder;
+	font-size: large;
+	border-radius: 4px;
+	padding-top: 25px;
+	text-decoration: underline;
+	letter-spacing: 2px;
+	text-shadow: 0.3px 0px 1px black;
+}
+::placeholder{
+	text-align: center;
+	text-transform: uppercase;
+	font-size: smaller;
+}
+span{
+	text-decoration: underline;
+}
+a{
+	text-decoration: none;
+}
+
+</style>
+
+</head>
+
+<body><center>
+	<header><marquee>WELCOME TO THE<span> 'NEW PRODUCT ADDING' </span>SECTION</marquee></header>
+	
+	<fieldset>
+		<legend><B>ENTER THE NEW PRODUCT DETAILS CAREFULLY</B></legend>
+	<form action="aps" method="post">
+		
+		<label for="sid">Product Code</label>
+            <input type="text" name="pcode" id="sid" placeholder="enter the product unique code" required>
+            <hr>
+
+            <label for="pwd">Product Name</label>
+            <input type="text" name="pname" id="pwd" placeholder="enter the product complete name" required>
+            <hr>
+
+            <label for="phone">Product Brand</label>
+            <input type="text" name="pcompany" id="phone" placeholder="enter the product brand name" required>
+            <hr>
+            
+            <label for="pp">Product Price</label>
+            <input type="text" name="pprice" id="pp" placeholder="set the product per-unit price" required>
+            <hr>
+            
+            <label for="pq">Product Quantity</label>
+            <input type="number" name="pqty" id="pq" placeholder="add total Quantity to list online" required>
+            <hr style="margin-bottom: 20px;">
+
+
+            <button type="submit">Add Product</button>
+		
+	</form>
+	<hr style="margin-bottom: 20px;">
+	<a href="view1"><button type="submit" style="font-weight: bolder;">View Live Products</button></a>
+</fieldset>
+</body>
+</html>

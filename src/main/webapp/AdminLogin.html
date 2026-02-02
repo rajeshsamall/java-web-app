@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style>
+	
+	fieldset{
+		margin-top: 50px;
+		width: fit-content;
+		padding: 65px;
+		height: 220px;
+		opacity: 96%;
+		border:0px ;
+		border-radius: 10px;
+		box-shadow: 0px 0px 20px rgb(204, 102, 0);
+	}
+	label{
+		padding:0 10px;
+		text-transform: uppercase;
+		font-family: 'Courier New', Courier, monospace;
+		letter-spacing: 3px;
+		color: rgb(108, 35, 0);
+		text-shadow: 0px 0px 120px darkorange;
+	}
+	button{
+		margin-top: 20px;
+		width: 90px;
+		margin-left: 20px;
+	}
+	input{
+		margin-right: 50px;
+		background-color: rgb(255, 235, 223);
+		border: 2px rgb(0, 0, 0) solid;
+		box-shadow: 0px 0px 3px darkorange;
+		border-radius: 4px;
+	}
+	button{
+		cursor: pointer;
+		text-transform: uppercase;
+		border: 2px black solid;
+		background-color: rgb(159, 159, 159);
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		letter-spacing: 1px;
+		border-radius: 4px;
+	}
+	button:hover{
+		background-color: darkorange;
+	}
+	button:active{
+		zoom: 99.5%;
+		background-color: rgb(115, 115, 255);
+	}
+	
+	footer{
+		width: 100%;
+		background-color: rgb(255, 171, 68);
+		position: fixed;
+		bottom: 0;
+		height: 30px;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		color: rgb(79, 44, 0); 
+		letter-spacing: 4px;
+		opacity: 95%;
+		box-shadow: 0px 0px 10px darkorange;
+	}
+</style>
+
+
+
+</head>
+
+<body style="background-image: url(ite-search-customer-experience.jpg); background-size: 100%;  background-repeat: repeat; background-position: center; margin: 0; padding: 0;"><center>
+	<fieldset style="background-color: rgb(244, 244, 244);">
+	<legend style="text-transform: uppercase; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(119, 66, 0); letter-spacing: 4px; margin: 0 auto;"><h2>Admin Login Portal</h2></marquee></legend>
+	<hr style="margin-top: 0px;">
+	
+	<form action="alog" method="post">
+
+            <label for="uname" style="display: inline-block; width: 200px;"><b>Admin Username:</label>
+            <input type="text" name="aname" id="uname" placeholder="Enter Username" required>
+           
+            <br><br>
+            <label for="pwd" style="display: inline-block; width: 200px;">Admin Password:</label>
+            <input type="password" name="apwd" id="pwd" placeholder="Enter Password" required>
+            <br><br><hr>
+
+     <button type="submit">Login</button>
+</form>
+</fieldset>
+<footer><h3 style="width: 100%; margin-top: 0px; padding-top: 5px;">REGISTERED ADMINS ONLY</h3></footer>
+
+</body>
+</html>

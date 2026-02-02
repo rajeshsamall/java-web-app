@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+
+<style>
+	
+	::placeholder{
+		padding-left: 2px;
+		opacity: 60%;
+	}
+	input{
+		border: 2px black groove;	
+		box-shadow: 0px 0px 10px gray;
+		border-radius: 4px;
+	}
+	#pword{
+				margin-bottom: 21.5px;
+	}
+	button:hover{
+		background-color: rgb(255, 129, 68);
+		font-family: 'Courier New', Courier, monospace;
+	}
+	#login:hover{
+		font-weight: bolder;
+		font-size: inherit;
+		font-family: 'Courier New', Courier, monospace;
+
+	}
+	#login:not(:hover){
+		background-color: rgb(192, 192, 192);
+		font-family: 'Courier New', Courier, monospace;
+		font-weight: bolder;
+		font-size: inherit;
+	}
+	
+	fieldset{
+		margin:75px 350px ;
+		padding: 50px 0px;
+		border: 0px;
+		box-shadow: 0px 0px 40px rgb(168, 168, 168);
+		border-radius: 10px;
+	}
+	header{
+		
+		letter-spacing: 10px;
+		text-transform: uppercase;
+		word-spacing: 15px;
+		text-align: center;
+		background-color: rgb(128, 128, 128);
+		background-position: 100%;
+		margin: 0 0;
+		padding: 0 0;
+		opacity: 90%;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		
+	}
+	body{
+		padding: 0px;
+		margin: 0px;
+	}
+	footer{
+		position: fixed;
+		bottom: 0;
+		width: 100%;
+		background-color: rgb(128, 128, 128);
+		opacity: 90%;
+		display: block;
+		margin-top: 119px;
+		padding: 0 0;		
+		background-position: 100%;
+		text-align: center;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		letter-spacing: 10px;
+		word-spacing: 15px;
+		font-weight: bold;
+	}
+	
+	label{
+		font-family: 'Courier New', Courier, monospace;
+		font-weight: bolder;
+		line-height: 20px;
+		text-shadow: 5px 0px 35px rgb(179, 179, 179);
+		font-size: large;
+	}
+	button{
+		border-radius: 4px;
+		background-color: silver;
+		cursor: pointer;
+	}
+	
+	#login:active{
+		background-color: rgb(115, 115, 255);
+	}
+</style>
+
+</head>
+
+<header><b><marquee>Welcome To Online-Electronic-Store</marquee></b></header>
+
+<body style="background-image: url(photo-1580974928064-f0aeef70895a.jpeg); background-position: 140%; background-repeat: no-repeat;  background-size: cover;"><center>
+
+<fieldset style=" background-color: rgb(239, 239, 239); opacity: 95%;">
+
+<form action="Cxlogin" method="post">
+
+            <label for="uname"><b>USERNAME</b></label>
+            <br>
+            <input type="text" name="uname" id="uname" placeholder="Enter Your Username" required>
+           
+            <br><br>
+            <label for="pword"><b>PASSWORD</b></label>
+            <br>
+            <input type="password" name="pword" id="pword" placeholder="Enter Your Password" required>
+            <br><br>
+
+     <button type="submit" id="login" style=" width: 85px; padding: 0 0;"><B>LOGIN</B></button>
+</form>
+<br><hr>
+<label  style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: medium; font-weight: lighter; text-transform: uppercase;">New Customer?</label>
+   <a href="CustomerRegister.html"><button style=" width: fit-content; text-decoration: underline; text-transform: uppercase; padding-top: 2px; border: transparent; background-color: transparent;"><b>create account</b></button></a>
+
+</fieldset>
+
+<footer id="footer" style="text-transform: uppercase;"></footer>
+<script>
+
+const footer = document.getElementById("footer");
+const messages = ["Customer ", "Login ", "Portal"];
+let i = 0;
+
+function showNext() {
+  if(i < messages.length){
+    footer.innerHTML += messages[i];
+    i++;
+    setTimeout(showNext, 600); // 20 milliseconds delay
+  }
+}
+
+showNext();
+</script>
+</center>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+
+<style>
+	label{
+		width: 170px;
+		display: inline-block;
+		text-transform: uppercase;
+		line-height: 30px;
+		font-family: 'Courier New', Courier, monospace;
+		font-weight: bold;
+		letter-spacing: 0.5px;
+		word-spacing: -2px;
+		
+	}
+	fieldset{
+		box-shadow: 0px 0px 15px whitesmoke;
+		border-radius: 10px;
+		text-align: left;
+	}
+	h2{
+		margin:0 0;
+		margin-bottom: 40px;
+		letter-spacing: 5px;
+		border: 1px thistle solid;
+		font-weight: lighter;
+		word-spacing: 7px;
+		text-align: inherit;
+		box-shadow: 0px 0px 15px rgb(0, 0, 0);
+	}
+	input{
+		border: 1.5px black solid;
+		border-radius: 3px;
+		box-shadow: 0px 0px 3px rgb(0, 0, 0);
+	}
+	button{
+		display: block;
+		margin: 10px  auto;
+		text-transform: uppercase;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		background-color: rgb(180, 180, 180);
+		border-radius: 3px;
+		letter-spacing: 1px;
+		cursor: pointer;
+
+	}
+	button:hover{
+	    background-color: rgb(255, 128, 64) ;	
+	}
+	
+	button:active{
+		background-color: rgb(255, 128, 64);
+		font-size: small;
+	}
+	input:hover{
+		zoom: 100.5%;
+		
+	}	
+	
+</style>
+
+
+</head>
+<body style="background-image: url(photo-1580974928064-f0aeef70895a.jpeg); margin: 0 0; padding: 0 0;"><center>
+	<header style="background-color: rgb(255, 227, 232); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><h2>NEW CUSTOMER REGISTRATION</h2></header>
+	
+	<Fieldset style="width: fit-content; margin: 0 auto; background-color: rgb(239, 239, 239); opacity: 95%; border: 0px; padding: 10px 25px;">
+        <legend style="text-transform: uppercase; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: lighter; letter-spacing: 2.5px; word-spacing: -2px; margin-left: 70px;"><b>Enter Your Details</b></legend>
+    <div><hr style="margin-bottom: 20px;"></div>         
+              
+        <form action="Cxreg" method="post">
+
+            <label for="uname">Create Username</label>
+            <input type="text" name="uname" id="uname" placeholder="Enter New Username" required>
+            <br><br>
+
+            <label for="pword">Create Password</label>
+            <input type="password" name="pword" id="pword" placeholder="Enter New Password" required>
+            <br><br>
+
+            <label for="fname">Enter FirstName</label>
+            <input type="text" name="fname" id="fname" placeholder="Enter Your FirstName" required>
+            <br><br>
+
+            <label for="lname">Enter LastName</label>
+            <input type="text" name="lname" id="lname" placeholder="Enter Your LastName" required>
+            <br><br>
+
+            <label for="addr">Delivery Address</label>
+            <input type="text" name="addr" id="addr" placeholder="Enter Your Address" style="height: 30px;" required>
+            <br><br>
+
+            <label for="mid">Email Address</label>
+            <input type="text" name="mid" id="mid" placeholder="Enter Your Email ID" required>
+            <br><br>
+
+            <label for="phno">Mobile Number</label>
+            <input type="text" name="phno" id="phno" placeholder="Enter Your Mobile Number" required>
+            <br><br><hr>
+
+            <button type="submit">Submit & Register</button>
+
+        </form>
+
+      </Fieldset>
+
+	
+	
+</center>
+
+</body>
+</html>
